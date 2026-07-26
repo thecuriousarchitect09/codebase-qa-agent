@@ -34,7 +34,7 @@ ollama pull llama3.1        # or qwen2.5-coder, codellama, mistral, etc.
 
 ```bash
 cd codebase-qa-agent
-python -m venv .venv && source .venv/bin/activate   # optional but recommended
+python3 -m venv .venv && source .venv/bin/activate   # optional but recommended
 pip install -r requirements.txt
 ```
 
