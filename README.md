@@ -1,3 +1,9 @@
+# 🎥 YouTube Tutorial
+
+Want to understand how this project works step by step?
+
+[Video walkthrough](https://youtu.be/6sLWhmJuLAQ)
+
 # 🧭 Codebase Q&A Agent
 
 Index a GitHub repository (or local folder) locally, then ask natural-language
